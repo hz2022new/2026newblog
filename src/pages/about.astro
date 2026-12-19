@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="关于" description="关于本站与作者。">
+  <section class="hero">
+    <h1>关于本站</h1>
+    <p>一个简洁、快速、专注阅读体验的个人博客。</p>
+  </section>
+
+  <div class="prose">
+    <p>
+      你好！这里是我用来记录日常思考、技术笔记和生活片段的小站。网站使用
+      <a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a>
+      静态生成，托管在 AWS Amplify 上。
+    </p>
+    <h2>本站特点</h2>
+    <ul>
+      <li>完全中文化界面，使用系统原生中文字体栈，国内访问加载更快。</li>
+      <li>自适应手机与桌面端，支持浅色 / 深色主题切换。</li>
+      <li>使用 Markdown 写作，新增文章只需添加文件即可。</li>
+    </ul>
+    <p>
+      如果你是站长，可以直接编辑 <code>src/pages/about.astro</code> 来完善你的个人简介和联系方式。
+    </p>
+  </div>
+</BaseLayout>

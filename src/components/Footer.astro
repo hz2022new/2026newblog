@@ -1,0 +1,12 @@
+---
+import { AUTHOR_NAME, SITE_TITLE } from '../consts';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© {year} {AUTHOR_NAME} · {SITE_TITLE}</span>
+    <span>基于 <a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a> 构建</span>
+  </div>
+</footer>
