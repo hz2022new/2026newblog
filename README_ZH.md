@@ -50,3 +50,4 @@ astro-minimal-blog-zh/
 - **新增文章**：在 `src/content/blog/` 下新建 `.md` 文件，填写顶部 `title`、`description`、`pubDate`（和可选的 `tag`）即可
 - **修改「关于」页面**：编辑 `src/pages/about.astro`
 - **修改正式域名**：部署绑定域名后，更新 `astro.config.mjs` 中的 `site` 字段
+  
